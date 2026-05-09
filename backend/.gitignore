@@ -1,0 +1,36 @@
+# === Python ===
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+*.egg-info/
+dist/
+build/
+*.egg
+
+# === Virtual environment ===
+.venv/
+venv/
+env/
+
+# === Testing ===
+.pytest_cache/
+htmlcov/
+.coverage
+coverage.xml
+
+# === Linting ===
+.ruff_cache/
+.mypy_cache/
+
+# === Environment ===
+.env
+.env.*
+!.env.example
+
+# === Uploads (user data) ===
+uploads/
+
+# === OS ===
+.DS_Store
+Thumbs.db

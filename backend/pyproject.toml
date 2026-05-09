@@ -1,0 +1,16 @@
+[project]
+name = "chalk-ai-backend"
+version = "0.1.0"
+description = "Chalk-AI FastAPI backend"
+requires-python = ">=3.12"
+
+[tool.ruff]
+line-length = 100
+target-version = "py312"
+
+[tool.ruff.lint]
+select = ["E", "F", "I", "B", "UP"]
+
+[tool.ruff.format]
+quote-style = "double"
+indent-style = "space"

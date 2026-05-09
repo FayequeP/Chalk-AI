@@ -1,0 +1,25 @@
+# === OS ===
+.DS_Store
+Thumbs.db
+Desktop.ini
+
+# === IDE / Editor ===
+.idea/
+.vscode/
+*.swp
+*.swo
+*~
+
+# === tool caches ===
+.ruff_cache/
+
+# === Uploads (user data — never commit) ===
+backend/uploads/
+
+# === Environment files ===
+.env
+.env.*
+!.env.example
+
+# === Logs ===
+*.log
